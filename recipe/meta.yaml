@@ -3,7 +3,7 @@
 
 package:
   name: r-etrunct
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 19b36c739e382be2f19bdbe4107337935d52a1ab8eb301326612318afdfbca2b
 
 build:
-  number: 1007
+  number: 1008
   noarch: generic
   rpaths:
     - lib/R/lib/
